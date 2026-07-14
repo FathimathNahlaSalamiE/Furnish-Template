@@ -1,0 +1,162 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{  
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    border: none;
+    outline: none;
+    text-decoration: none;
+    transition: .2s linear;
+}
+:root{
+    --main-color:#d27809;
+    --black:#0b0b0b;
+    --bg:#fff;
+    --border:.1rem solid rgba(255,255,255,.3);
+}
+body{
+    background-color: var(--bg);
+}
+
+
+
+.home-page,.home-second{
+    padding-bottom: 7rem;
+}
+
+.nav-bar{
+    height: 85px;
+    background: var(--bg);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+    display: flex;
+    justify-content: space-between;
+    position: relative; 
+    z-index: 10;
+    padding: 1rem;
+}
+.nav-bar .logo{
+    margin-left: 1.5rem;
+}
+.nav-bar ul{
+    list-style-type:none;
+    display: flex;
+}
+.nav-bar li{
+    font-size: large;
+    text-transform: uppercase;
+    padding: .8rem;
+}
+.nav-bar a{
+    color: rgb(71, 71, 71);
+    text-decoration: none;
+}
+.phone-n-menu{
+    display: flex;
+}
+.phone-n-menu h3{
+    font-size: 1rem;
+}
+.phone-n-menu h2,h3{
+    padding: .5rem;
+    margin: .5rem;
+}
+.phone-n-menu .menu{
+    cursor: pointer;
+    font-size: 1.8rem;
+    transition: transform .2s linear;
+    font-weight: bold;
+}
+.phone-n-menu h2{
+    margin-top: 0;
+}
+.footer{
+    height: 100%;
+    background: rgb(31,31,28);
+    opacity: 1;
+}
+.footer-link{
+    color: #837a6d;
+    text-decoration: none;
+    padding: 6px;
+}
+.footer-logo{
+    color: #837a6d;
+    font-size: medium;
+    font-weight: 600;
+}
+.text-style{
+    color: #c4c3c1; 
+}
+.footer-text{
+    font-size: 4rem;
+}
+.footer-email{
+    margin-bottom: 0;
+}
+.download-btn{
+    background: #000000;
+    color: #ffffff;
+}
+.home-page{
+    height: 100%;
+    padding-left: 10rem;
+    padding-right: 10rem;
+}
+.carousel-caption h5{
+    margin-top: -50rem;
+    font-size: 3rem;
+    font-style: italic;
+    color: var(--main-color);
+}
+.carousel-caption h2{
+    font-size: 3.5rem;
+}
+.home-second a:hover{
+    color:var(--main-color);
+}
+.home-third{
+    background-image: url(./images/couch-with-cushions-glass-table.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 70vh;
+}
+
+
+@media (max-width: 768px) {
+    .nav-bar h3{
+        display: none;
+    }
+    .nav-bar a{
+        color: rgb(71, 71, 71);
+    }
+    .phone-n-menu .menu.active{
+        transform: rotate(90deg);
+    }
+    .nav-bar .nav-bars{
+        display: none;
+    }
+    .nav-bar .nav-bars ul{
+        flex-direction: column;
+        padding: 1rem;
+    }
+    .nav-bar .nav-bars.active{
+        display: inline;
+        position: absolute;
+        top: 0%; right: 0%;
+        background: #fff;
+        width: 15rem;
+        max-width: 80vw;
+        height: calc(100vh - 23rem);
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+        transition: right .3s ease;
+    }
+    .home-page{
+        height: 100vh;
+        padding: 0;
+    }
+    .carousel{
+        width: 100vw;
+    }
+}
